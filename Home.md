@@ -8,7 +8,7 @@
 
 
 ### Estructura de la documentación:
-1. [**Descripción del diseño**](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Resumen-general)
+1. [**Descripción del diseño**](https://github.com/lautarobima/actividad2.3ConectividadIoT/wiki/Descripci%C3%B3n-del-dise%C3%B1o)
    1. Tipo de red
    2. Protocolos utilizados
    3. Diagrama del ecosistema IoT
