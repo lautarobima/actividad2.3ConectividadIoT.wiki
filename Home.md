@@ -15,5 +15,5 @@
 2. [**Proceso de validación**](https://github.com/lautarobima/actividad2.3ConectividadIoT/wiki/Proceso-de-validaci%C3%B3n)
    1. Validacion
    2. Retos
-3. [**Referencias de apoyo**](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Resultados)
+3. [**Referencias de apoyo**](https://github.com/lautarobima/actividad2.3ConectividadIoT/wiki/Referencias-de-apoyo)
     1. Fuentes
