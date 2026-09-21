@@ -1,0 +1,19 @@
+# Wiki de Actividad 2.3 Conectividad IoT
+
+
+### Integrantes:
+* Nicolas Salazar Mendez
+* Lautaro Facundo Biondo de Marco
+* Tiffany Cardona Perez
+
+
+### Estructura de la documentación:
+1. [**Descripción del diseño**](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Resumen-general)
+   1. Tipo de red
+   2. Protocolos utilizados
+   3. Diagrama del ecosistema IoT
+2. [**Proceso de validación**](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Soluci%C3%B3n-propuesta)
+   1. Validacion
+   2. Retos
+3. [**Referencias de apoyo**](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Resultados)
+    1. Fuentes
